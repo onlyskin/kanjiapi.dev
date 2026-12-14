@@ -254,6 +254,11 @@ const projects = [
       name: 'YoiStudy',
       slug: 'a platform for learning Japanese characters, with animations, stroke orders, and meanings'
     },
+    {
+      href: 'https://github.com/Rodrigo-Matuz/kanatype',
+      name: 'KanaType',
+      slug: 'an open-source app for practising kana and JLPT kanji with your own texts and flashcards, on Windows, Linux and Android'
+    },
 ]
 
 const About = {
